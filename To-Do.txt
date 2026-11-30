@@ -1,0 +1,10 @@
+Update the github, linkedin, and email url text in about.md
+
+Update the technical skills in about.md
+
+Change and update the education section of about.md
+
+Create a template for the project pages
+
+Add my Resume PDF
+
