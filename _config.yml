@@ -1,7 +1,7 @@
 title: "Your Name | Robotics & Autonomous Systems Engineer"
 description: "Engineering portfolio showcasing robotics, computer vision, and embedded systems."
-url: "https://<your-username>.github.io"
-baseurl: ""
+url: "https://SBarne34.github.io"
+baseurl: "/Portfolio"
 
 # Build settings
 markdown: kramdown
