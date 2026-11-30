@@ -4,7 +4,9 @@ Update the technical skills in about.md
 
 Change and update the education section of about.md
 
-Create a template for the project pages
+Add pages for Autonomous Target-Oriented Mobile Robot, Tic-Tac-Toe Playing Robot, Maze Solving Robotic Arm, 
+Agentic AI Integration, National Highway Traffic Safety Administration (NHTSA) Data Analysis,
+Capstone Project: NASA Psyche Exploration Rover
 
 Add my Resume PDF
 
