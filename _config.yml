@@ -1,0 +1,27 @@
+title: "Your Name | Robotics & Autonomous Systems Engineer"
+description: "Engineering portfolio showcasing robotics, computer vision, and embedded systems."
+url: "https://<your-username>.github.io"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Define the projects collection
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Default layouts so you don't have to specify them in every Markdown file
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
