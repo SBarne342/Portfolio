@@ -62,4 +62,4 @@ Looking for roles in robotics, automation, perception, or mechatronic systems en
 * **GitHub:** [github.com/yourusername](https://github.com/yourusername)
 * **LinkedIn:** [linkedin.com/in/yourusername](https://linkedin.com/in/yourusername)
 * **Email:** [your.email@example.com](mailto:your.email@example.com)
-* **Resume:** [Download PDF](/assets/resume.pdf)
+* **Resume:** [Download PDF]({{ '/assets/resume.pdf' | relative_url }})
