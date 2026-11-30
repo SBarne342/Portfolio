@@ -7,7 +7,7 @@ title: "Home"
   <p>Building perception pipelines, autonomous navigation stacks, and mechatronic hardware from simulation to deployment.</p>
   <div class="hero-actions">
     <a href="{{ '/projects/' | relative_url }}" class="btn">View All Projects</a>
-    <a href="https://github.com/yourusername" class="btn btn-secondary">GitHub</a>
+    <a href="https://github.com/SBarne342" class="btn btn-secondary">GitHub</a>
   </div>
 </section>
 

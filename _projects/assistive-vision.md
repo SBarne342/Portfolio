@@ -5,8 +5,8 @@ date_range: "Fall 2026"
 featured: true
 order: 1
 tags: ["Computer Vision", "RT-DETR", "Embedded", "Python"]
-hero_image: "/assets/images/assistive-vision-demo.gif"
-github: "https://github.com/yourusername/assistive-vision"
+hero_image: "/assets/images/PlaceHolder.jpeg"
+github: "https://github.com/sbarne342/assistive-vision"
 demo: "https://youtube.com/..."
 ---
 
