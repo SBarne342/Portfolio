@@ -27,7 +27,7 @@ permalink: /projects/
 
 <!-- Complete Project Grid -->
 <div class="project-grid" id="project-grid">
-  {% assign sorted_projects = site.projects | sort: "order" %}
+  {% assign sorted_projects = site.projects | sort: "order" | reverse %}
   {% for project in sorted_projects %}
     {% capture tag_slugs %}{% for tag in project.tags %}{{ tag | slugify }} {% endfor %}{% endcapture %}
     <div class="card project-item" data-tags="{{ tag_slugs | strip }}">

@@ -3,7 +3,7 @@ title: "Wearable Assistive Vision System"
 summary: "Real-time object detection and multi-sensory haptic/bone-conduction guidance on AR glasses."
 date_range: "Fall 2026"
 featured: true
-order: 1
+order: 2
 tags: ["Computer Vision", "RT-DETR", "Embedded", "Python"]
 hero_image: "/assets/images/PlaceHolder.jpeg"
 github: "https://github.com/sbarne342/assistive-vision"
