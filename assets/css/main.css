@@ -368,7 +368,7 @@ footer {
 }
 
 table {
-  width: Auto;
+  width: auto;
   border-collapse: collapse;
   border: 1px solid #cbd5e1;
   margin: 1rem 0;
