@@ -1,5 +1,5 @@
 ---
-title: "[TITLE]"
+title: "NASA Psyche Rover Capstone Project"
 summary: "[SUMMARY]"
 date_range: "[Spring/Summer/Fall/Winter] [DATE]"
 featured: false #Will add it to the featured projects on the home page
