@@ -79,7 +79,7 @@ Both springs showed large deflections under load, and approximate material selec
 * **Axle Sizing:** Switched from misaligned PVC pipe trials to cut-to-fit stainless steel pipe axles for cleaner bearing fitment.
 
 ### Testing & Showcase Outcomes
-* **Electrical & Mobility Results:** Bench and post-assembly electrical tests confirmed proper motor and controller operation, and the prototype achieved **forward and backward movement**, meeting two core mobility criteria and finishing **$1,859.59 under its $4,000 budget** ($2,140.41 spent).
+* **Electrical & Mobility Results:** Bench and post-assembly electrical tests confirmed proper motor and controller operation, and the prototype achieved **forward and backward movement**, meeting two core mobility criteria and finishing **$$1,859.59 under its $$4,000 budget** ($$2,140.41 spent).
 * **Limitations & Unmet Terrain Tests:** Because assembly and structural rework consumed schedule time leading up to the December Innovation Showcase, the rover operated at low speed with mechanically fastened legs and was **not tested on simulated rocky/cratered Psyche terrain** or low-gravity rigs.
 
 ---
