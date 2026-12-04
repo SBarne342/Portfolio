@@ -4,8 +4,6 @@ summary: "Designed, analyzed, and built a four-tracked articulated mobility syst
 date_range: "Fall 2024"
 order: 1
 featured: false
-role: "Capstone Team Member (4-Person Team)"
-sponsor: "NASA Psyche Mission / Arizona State University (EGR 402)"
 tags:
   - Robotics
   - SOLIDWORKS
@@ -51,12 +49,12 @@ Doubling the $6.8\text{ kg}$ kit mass to **$13.6\text{ kg}$** to account for add
 ### Slope-Climbing Analysis
 From a free-body diagram on an inclined plane of angle $\theta$, avoiding slip requires $\mu \cdot m \cdot g \cdot \cos\theta < m \cdot g \cdot \sin\theta$, or $\mu < \tan\theta$:
 
-| Friction Coefficient ($\mu$) | Surface Reference Case | Max Slope Angle ($\theta$) |
-| :--- | :--- | :--- |
-| $0.6$ | Rubber / concrete reference | $30.96^\circ$ |
-| $1.0$ | Solid / rubber lower bound | $45.00^\circ$ |
-| $1.5$ | Rough surface reference | $56.31^\circ$ |
-| $4.0$ | Solid / rubber upper bound | $75.97^\circ$ |
+| Friction Coefficient ($\mu$)   | Surface Reference Case   | Max Slope Angle ($\theta$)   |
+| :---   | :---   | :---   |
+| $0.6$   | Rubber / concrete reference   | $30.96^\circ$   |
+| $1.0$   | Solid / rubber lower bound   | $45.00^\circ$   |
+| $1.5$   | Rough surface reference   | $56.31^\circ$   |
+| $4.0$   | Solid / rubber upper bound   | $75.97^\circ$   |
 
 Across every friction case, the theoretical incline limit exceeds our **$20^\circ\text{–}30^\circ$** target slope requirement.
 
