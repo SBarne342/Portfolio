@@ -10,6 +10,9 @@ tags:
   - FEA Simulation
   - Mechanical Design
   - Rapid Prototyping
+hero_image: "/assets/images/PlaceHolder.jpeg"
+github: "https://github.com/sbarne342/[FILE_NAME]"
+demo: "https://youtube.com/..."
 ---
 
 ## Project Context & Mission Objective
