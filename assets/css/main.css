@@ -376,6 +376,7 @@ table {
 
 th,
 td {
+  background-color: #334155;
   border: 1px solid #cbd5e1;
   padding: 12px 24px;
   text-align: left;
