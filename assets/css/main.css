@@ -376,6 +376,7 @@ table {
 
 th,
 td {
+  background-color: #32363b;
   border: 1px solid #cbd5e1;
   padding: 12px 24px;
   text-align: left;
@@ -391,11 +392,3 @@ tr:nth-child(even) td {
   background-color: #32363b;
 }
 
-table thead th,
-table th {
-  background-color: #334155;
-  color: #ffffff;
-  border: 1px solid #cbd5e1;
-  padding: 12px 24px;
-  text-align: left;
-}
