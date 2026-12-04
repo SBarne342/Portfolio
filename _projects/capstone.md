@@ -1,8 +1,7 @@
 ---
-layout: project
 title: "NASA Psyche Rover Mobility Prototype"
 summary: "Designed, analyzed, and built a four-tracked articulated mobility system for a NASA Psyche asteroid surface exploration concept prototype."
-date: "Fall 2024
+date_range: "Fall 2024"
 order: 1
 featured: false
 role: "Capstone Team Member (4-Person Team)"
