@@ -53,7 +53,7 @@ Doubling the $6.8\text{ kg}$ kit mass to **$13.6\text{ kg}$** to account for add
 From a free-body diagram on an inclined plane of angle $\theta$, avoiding slip requires $\mu \cdot m \cdot g \cdot \cos\theta < m \cdot g \cdot \sin\theta$, or $\mu < \tan\theta$:
 
 | Friction Coefficient ($\mu$)   | Surface Reference Case   | Max Slope Angle ($\theta$)   |
-| :-----:   | :-----:   | :-----:   |
+| :---:   | :---:   | :---:   |
 | $0.6$   | Rubber / concrete reference   | $30.96^\circ$   |
 | $1.0$   | Solid / rubber lower bound   | $45.00^\circ$   |
 | $1.5$   | Rough surface reference   | $56.31^\circ$   |
