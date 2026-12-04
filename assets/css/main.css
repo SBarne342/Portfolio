@@ -368,7 +368,7 @@ footer {
 }
 
 table {
-  width: 100%;
+  width: Auto;
   border-collapse: collapse;
   border: 1px solid #cbd5e1;
   margin: 1rem 0;
@@ -378,7 +378,7 @@ th,
 td {
   background-color: #32363b;
   border: 1px solid #cbd5e1;
-  padding: 6px 4px;
+  padding: 6px 12px;
   text-align: left;
   vertical-align: top;
 }
