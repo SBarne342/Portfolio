@@ -53,7 +53,7 @@ Doubling the $6.8\text{ kg}$ kit mass to **$13.6\text{ kg}$** to account for add
 From a free-body diagram on an inclined plane of angle $\theta$, avoiding slip requires $\mu \cdot m \cdot g \cdot \cos\theta < m \cdot g \cdot \sin\theta$, or $\mu < \tan\theta$:
 
 | Friction Coefficient ($\mu$)   | Surface Reference Case   | Max Slope Angle ($\theta$)   |
-| :---   | :---   | :---   |
+| :---   | :---:   | ---:   |
 | $0.6$   | Rubber / concrete reference   | $30.96^\circ$   |
 | $1.0$   | Solid / rubber lower bound   | $45.00^\circ$   |
 | $1.5$   | Rough surface reference   | $56.31^\circ$   |
@@ -79,7 +79,7 @@ Both springs showed large deflections under load, and approximate material selec
 * **Axle Sizing:** Switched from misaligned PVC pipe trials to cut-to-fit stainless steel pipe axles for cleaner bearing fitment.
 
 ### Testing & Showcase Outcomes
-* **Electrical & Mobility Results:** Bench and post-assembly electrical tests confirmed proper motor and controller operation, and the prototype achieved **forward and backward movement**, meeting two core mobility criteria and finishing **$1,859.59$ under its $\$4,000$ budget** ($\$2,140.41$ spent).
+* **Electrical & Mobility Results:** Bench and post-assembly electrical tests confirmed proper motor and controller operation, and the prototype achieved **forward and backward movement**, meeting two core mobility criteria and finishing **$1,859.59 under its $4,000 budget** ($2,140.41 spent).
 * **Limitations & Unmet Terrain Tests:** Because assembly and structural rework consumed schedule time leading up to the December Innovation Showcase, the rover operated at low speed with mechanically fastened legs and was **not tested on simulated rocky/cratered Psyche terrain** or low-gravity rigs.
 
 ---
